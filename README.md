@@ -67,4 +67,4 @@ Found a bug or want to suggest a feature? Please open an issue on [GitHub Issues
 
 ## Contact
 
-For any inquiries, contact [Sebastian Latham] sebastian.tlatham@gmail.com
+For any inquiries, contact [Josh Rimes](joshjohn1104@gmail.com)

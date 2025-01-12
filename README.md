@@ -1,4 +1,4 @@
-# Network Graph Visualisation and Inspection Tool
+# Graph Visualisation and Analysis Tool
 
 ## Description
 
@@ -33,7 +33,7 @@ Information represented in a graph/network-based form can be defined as a set of
 
 ## Configuration
 
-- The tool uses environment variables for configuration. Create a `.env` file and message Sebastian Latham using email below for the environment variables.
+- The tool uses environment variables for configuration. Create a `.env` file and message Josh Rimes for the environment variables.
 
 ## Dependencies
 
@@ -63,7 +63,7 @@ Information represented in a graph/network-based form can be defined as a set of
 
 ## Issues
 
-Found a bug or want to suggest a feature? Please open an issue on [GitHub Issues](https://github.com/ydusf/Network-Visualisation-Tool/issues).
+Found a bug or want to suggest a feature? Please open an issue on [GitHub Issues](https://github.com/Rimesy/Graph-Visualisation-Analyser/issues).
 
 ## Contact
 

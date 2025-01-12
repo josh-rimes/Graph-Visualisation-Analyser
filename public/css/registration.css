@@ -1,0 +1,101 @@
+@import 'globals.css';
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  background-image: url("/img/backgrounds/test2.jpg");
+  background-size: 100% 100%;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.register-box {
+  background: transparent;
+  text-align: center;
+  border: 2px solid rgba(255, 255, 255, .5);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+  padding: 40px;
+border-radius: 10px;
+}
+
+h3 {
+  color: var(--text-color);
+  font-size: var(--lg-font-size);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--text-color);
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  padding: 5px;
+  margin-bottom: 15px;
+  border: 1px solid var(--text-color);
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+}
+
+.register-btn {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  cursor: pointer;
+  margin-bottom: 25px;
+  color: black;
+}
+
+.register-btn:hover {
+  background-color: darken(var(--accent-color), 10%);
+}
+
+.signup-btn {
+  font-size: 12px;
+  background-color: var(--accent-color);
+  color: black;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.signup-btn:hover {
+  background-color: darken(var(--accent-color), 10%);
+}
+
+.swirl-img {
+  height: 80vh;
+  float: right;
+}
+
+@media screen and (max-width: 800px) {
+  .swirl-img {
+    display: none;
+  }
+
+  .register-box {
+    width: 40vw;
+  }
+}
+
+footer {
+  display: none;
+}
